@@ -8,10 +8,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/wordmark?username=Amogh9000&theme=aurora&label=Amogh%20Manjunath" alt="Terminal wordmark" />
-</p>
-
 ---
 ### <img src="https://api.iconify.design/lucide:user-check.svg?color=%2358a6ff" width="22" height="22" align="center" /> About Me
 
