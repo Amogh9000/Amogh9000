@@ -66,9 +66,7 @@ Final-year student at BMS College of Engineering, building applied ML and genera
 Open to AI/ML and backend engineering opportunities.
 
 <p align="center">
-  <img src="./connect.svg" width="100%" alt="GitHub, LinkedIn and Portfolio links" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/Amogh9000">GitHub</a> · <a href="https://www.linkedin.com/in/amogh-m-866323355/">LinkedIn</a> · <a href="https://amoghm.onrender.com">Portfolio</a>
+  <a href="https://github.com/Amogh9000"><img src="./connect-github.svg?v=1" alt="GitHub" height="60" /></a>
+  <a href="https://www.linkedin.com/in/amogh-m-866323355/"><img src="./connect-linkedin.svg?v=1" alt="LinkedIn" height="60" /></a>
+  <a href="https://amoghm.onrender.com"><img src="./connect-portfolio.svg?v=1" alt="Portfolio" height="60" /></a>
 </p>
