@@ -1,73 +1,78 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Amogh%20Manjunath&fontSize=40&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20and%20Data%20Science%20&descAlignY=55&descSize=16" />
+  <img src="./room.svg" width="100%" alt="Amogh Manjunath's desk" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/amogh-m-866323355/">
-    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
-  </a>
+  <img src="./about.svg" width="100%" alt="About Amogh Manjunath" />
 </p>
 
----
-### <img src="https://api.iconify.design/lucide:user-check.svg?color=%2358a6ff" width="22" height="22" align="center" /> About Me
+## About
 
-AI & Data Science Undergraduate.
+Final-year student at BMS College of Engineering, building applied ML and generative AI systems.
 
-* <img src="https://api.iconify.design/lucide:microscope.svg?color=%2358a6ff" width="16" height="16" align="center" /> **Former Samsung Prism Intern @ Samsung R&D Institute India**: Built edge audio classification systems using knowledge distillation and INT8 quantization.
-* <img src="https://api.iconify.design/lucide:zap.svg?color=%2358a6ff" width="16" height="16" align="center" /> **Specialization**: Edge Deep Learning, Generative AI Pipelines (RAG & Agentic AI), Signal Processing, and Model Optimization.
-* <img src="https://api.iconify.design/lucide:trophy.svg?color=%2358a6ff" width="16" height="16" align="center" /> **Achievement**: 1st Place Winner at **AiDeate Hackathon**.
+- Based in **Bengaluru, India**
+- Graduating in **2027** · CGPA **8.15**
+- Former R&D Intern at **Samsung R&D Institute India** (Samsung PRISM)
+- [Portfolio](https://amoghm.onrender.com) · [LinkedIn](https://www.linkedin.com/in/amogh-m-866323355/)
 
----
+## Highlights
 
-### <img src="https://api.iconify.design/lucide:swords.svg?color=%2358a6ff" width="22" height="22" align="center" /> System Specs & Skill EXP
+- **1st place**, AiDeate Hackathon
+- **National Finalist**, MumbaiHacks
+- **Published** in IJSREM (Dec 2025): *Crisis Cascades: Modeling Information Spread and Identifying Key Informers During Disasters Using Social Network Analysis*
 
-| Skill Module | Level | Mastery |
-| :--- | :---: | :--- |
-| **Model Optimization & INT8** | `LVL 90` | `[██████████████████░░] 90%` |
-| **PyTorch & Audio ML** | `LVL 85` | `[████████████████░░░░] 85%` |
-| **Agentic AI & RAG** | `LVL 80` | `[████████████████░░░░] 80%` |
-| **Edge Deployment (Docker/FastAPI)** | `LVL 75` | `[██████████████░░░░░░] 75%` |
+## Skills
 
----
-### <img src="https://api.iconify.design/lucide:cpu.svg?color=%2358a6ff" width="22" height="22" align="center" /> Technical Stack
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**Languages, ML/DL, Deployment & Analytics**
+**ML / Deep Learning**  
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge&logo=xgboost&logoColor=white) ![SHAP](https://img.shields.io/badge/SHAP-6B46C1?style=for-the-badge) ![Prophet](https://img.shields.io/badge/Prophet-0F52BA?style=for-the-badge)
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,r,pytorch,tensorflow,sklearn,opencv,docker,fastapi,aws,git,tableau,powerbi" />
-</p>
+**Generative AI**  
+![RAG](https://img.shields.io/badge/RAG-6B46C1?style=for-the-badge) ![Agentic Workflows](https://img.shields.io/badge/Agentic%20Workflows-FF4B4B?style=for-the-badge) ![LLMs](https://img.shields.io/badge/LLMs-10a37f?style=for-the-badge) ![Vector Databases](https://img.shields.io/badge/Vector%20Databases-412991?style=for-the-badge)
 
-| Category | Skills & Technologies |
-|----------|----------------------|
-| **Generative AI** | ![RAG](https://img.shields.io/badge/RAG-6B46C1?style=flat&logoColor=white) ![Agentic Workflows](https://img.shields.io/badge/Agentic%20Workflows-FF4B4B?style=flat&logoColor=white) ![LLMs](https://img.shields.io/badge/LLMs-GPT%20%7C%20Claude%20%7C%20Gemini-10a37f?style=flat) ![Vector DBs](https://img.shields.io/badge/Vector%20Databases-412991?style=flat) |
-| **Signal & Data Proc.** | ![Audio](https://img.shields.io/badge/Audio%20Processing-Log--Mel%20Spectrograms-1DB954?style=flat) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) |
----
+**Audio & Data**  
+![Audio Processing](https://img.shields.io/badge/Audio%20Processing-1DB954?style=for-the-badge) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-### <img src="https://api.iconify.design/lucide:award.svg?color=%2358a6ff" width="22" height="22" align="center" /> Certifications & Achievements
-* <img src="https://api.iconify.design/lucide:award.svg?color=%23e3b341" width="16" height="16" align="center" /> **1st Place Winner** — AiDeate Hackathon *(Credit Risk Assessment Platform)*
-* <img src="https://api.iconify.design/lucide:shield-check.svg?color=%2358a6ff" width="16" height="16" align="center" /> **Oracle Certified Generative AI Professional** (OCI 2025)
-* <img src="https://api.iconify.design/lucide:shield-check.svg?color=%2358a6ff" width="16" height="16" align="center" /> **Oracle Certified AI Foundations Associate** (OCI 2025)
-* <img src="https://api.iconify.design/lucide:bar-chart-3.svg?color=%2358a6ff" width="16" height="16" align="center" /> **Associate Data Analyst** — DataCamp
-* <img src="https://api.iconify.design/lucide:brain.svg?color=%2358a6ff" width="16" height="16" align="center" /> **Introduction to TensorFlow for AI/ML/DL** — Coursera
-* <img src="https://api.iconify.design/lucide:globe.svg?color=%2358a6ff" width="16" height="16" align="center" /> **Artificial Intelligence Fundamentals** — IBM SkillsBuild
+**Backend & Databases**  
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
----
+**Tools**  
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-### <img src="https://api.iconify.design/lucide:rocket.svg?color=%2358a6ff" width="22" height="22" align="center" /> Contribution Space Shooter
+## Selected work
+
+- **AuraOps**: hospital operations platform on PostgreSQL, MongoDB, Neo4j and SQLite
+- **Pulse V2**: 4-agent hospital forecasting system using Groq and Prophet
+- **ARGUS** (final-year project, ongoing): digital twin drift detection for PCB manufacturing with CUSUM and an LSTM autoencoder
+- **CrediFi**: credit risk platform (XGBoost + SHAP), team project; I built the Streamlit UI
+- **[WaySpeak](https://linguapath-kappa.vercel.app/)**: language learning app with Next.js and FastAPI
+- **[Salary Predictor](https://github.com/Amogh9000/salarypred)**: model comparison on the UCI Adult dataset
+
+## Certifications
+
+- Oracle Cloud Infrastructure 2025 Generative AI Professional
+- Oracle Cloud Infrastructure AI Foundations Associate
+- Google Advanced Data Analytics
+- DataCamp Associate Data Analyst
+- TensorFlow for AI, ML and Deep Learning (Coursera)
+- IBM AI Fundamentals
+
+## Contribution Space Shooter
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Amogh9000/Amogh9000/main/space-shooter.gif" alt="Space Shooter animation" />
 </p>
 
----
+## Let’s connect
 
-### <img src="https://api.iconify.design/lucide:mail.svg?color=%2358a6ff" width="22" height="22" align="center" /> Let's Connect
-
+Open to AI/ML and backend engineering opportunities.
 
 <p align="center">
-  Open for collaborations, ML research discussions, and backend/AI system engineering opportunities!
+  <img src="./connect.svg" width="100%" alt="GitHub, LinkedIn and Portfolio links" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
+  <a href="https://github.com/Amogh9000">GitHub</a> · <a href="https://www.linkedin.com/in/amogh-m-866323355/">LinkedIn</a> · <a href="https://amoghm.onrender.com">Portfolio</a>
 </p>
