@@ -43,21 +43,17 @@ Final-year student at BMS College of Engineering, building applied ML and genera
 
 ## Selected work
 
-- **AuraOps**: hospital operations platform on PostgreSQL, MongoDB, Neo4j and SQLite
-- **Pulse V2**: 4-agent hospital forecasting system using Groq and Prophet
-- **ARGUS** (final-year project, ongoing): digital twin drift detection for PCB manufacturing with CUSUM and an LSTM autoencoder
-- **CrediFi**: credit risk platform (XGBoost + SHAP), team project; I built the Streamlit UI
-- **[WaySpeak](https://linguapath-kappa.vercel.app/)**: language learning app with Next.js and FastAPI
-- **[Salary Predictor](https://github.com/Amogh9000/salarypred)**: model comparison on the UCI Adult dataset
+<table>
+<tr><td width="50%"><a href="https://github.com/Amogh9000/Auraops"><img src="./project-auraops.svg" width="100%" alt="auraops" /></a></td><td width="50%"><a href="https://github.com/Amogh9000/pulse_v2"><img src="./project-pulse-v2.svg" width="100%" alt="pulse-v2" /></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/GHOSTRIDER74/ARGUS"><img src="./project-argus.svg" width="100%" alt="argus" /></a></td><td width="50%"><a href="https://github.com/Amogh9000/CrediFi"><img src="./project-credifi.svg" width="100%" alt="credifi" /></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/Amogh9000/linguapath"><img src="./project-wayspeak.svg" width="100%" alt="wayspeak" /></a></td><td width="50%"><a href="https://github.com/Amogh9000/salarypred"><img src="./project-salarypred.svg" width="100%" alt="salarypred" /></a></td></tr>
+</table>
 
 ## Certifications
 
-- Oracle Cloud Infrastructure 2025 Generative AI Professional
-- Oracle Cloud Infrastructure AI Foundations Associate
-- Google Advanced Data Analytics
-- DataCamp Associate Data Analyst
-- TensorFlow for AI, ML and Deep Learning (Coursera)
-- IBM AI Fundamentals
+<p align="center">
+  <img src="./certs.svg" width="100%" alt="Certifications" />
+</p>
 
 ## Contribution Space Shooter
 
