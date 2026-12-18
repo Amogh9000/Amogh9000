@@ -18,7 +18,7 @@ Final-year student at BMS College of Engineering, building applied ML and genera
 ## Highlights
 
 - **1st place**, AiDeate Hackathon
-- **National Finalist**, MumbaiHacks
+- **National Semi-Finalist**, MumbaiHacks
 - **Published** in IJSREM (Dec 2025): *Crisis Cascades: Modeling Information Spread and Identifying Key Informers During Disasters Using Social Network Analysis*
 
 ## Skills
