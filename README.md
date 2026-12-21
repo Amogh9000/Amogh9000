@@ -11,7 +11,7 @@
 Final-year student at BMS College of Engineering, building applied ML and generative AI systems.
 
 - Based in **Bengaluru, India**
-- Graduating in **2027** · CGPA **8.15**
+- Graduating in **2027**
 - Former R&D Intern at **Samsung R&D Institute India** (Samsung PRISM)
 - [Portfolio](https://amoghm.onrender.com) · [LinkedIn](https://www.linkedin.com/in/amogh-m-866323355/)
 
